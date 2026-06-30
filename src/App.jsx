@@ -2,7 +2,7 @@ import './App.css'
 import TravelTrip from './components/TravelTrip'
 
 const App = () => (
-  <div className="app-container">
+  <div className='app-container'>
     <TravelTrip />
   </div>
 )
